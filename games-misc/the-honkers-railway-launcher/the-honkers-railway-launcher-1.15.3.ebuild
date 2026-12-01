@@ -506,10 +506,7 @@ DEPEND="
 	)
 
 	app-arch/xz-utils
-	|| (
-		>=app-arch/7zip-24.09[symlink(+)]
-		app-arch/p7zip
-	)
+	>=app-arch/7zip-24.09[symlink(+)]
 	dev-libs/glib:2
 	gui-libs/libadwaita:1
 	x11-libs/cairo
