@@ -587,7 +587,7 @@ RDEPEND="
 	>=gui-libs/libadwaita-1.7
 "
 
-RUST_MIN_VER="1.95"
+RUST_MIN_VER="1.95.0"
 
 inherit cargo xdg-utils desktop
 
