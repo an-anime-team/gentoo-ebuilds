@@ -608,7 +608,7 @@ LICENSE+="
 	CDLA-Permissive-2.0 ISC MIT MPL-2.0 Unicode-3.0 ZLIB BZIP2
 "
 SLOT="0"
-KEYWORDS="~amd64"
+KEYWORDS="~amd64 ~arm64"
 
 # rust does not use *FLAGS from make.conf, silence portage warning
 # update with proper path to binaries this crate installs, omit leading /
@@ -638,6 +638,8 @@ src_install() {
 
 pkg_postinst() {
 	xdg_desktop_database_update
+
+	optfeature "game sandboxing (highly recommended)" sys-apps/bubblewrap
 }
 
 pkg_postrm() {
