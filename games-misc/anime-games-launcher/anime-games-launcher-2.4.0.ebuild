@@ -636,7 +636,7 @@ RDEPEND="
 
 RUST_MIN_VER="1.95.0"
 
-inherit cargo xdg-utils desktop
+inherit cargo xdg-utils desktop optfeature
 
 DESCRIPTION="Universal linux launcher for anime games"
 # Double check the homepage as the cargo_metadata crate
